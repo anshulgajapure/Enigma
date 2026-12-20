@@ -1,16 +1,22 @@
-# enigma
-
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Enigma is a trading app where users can trade assets, buy, and sell based on market conditions. It provides a seamless experience for market analysis, transaction management, and portfolio tracking.
+![Screenshot 2025-02-18 at 10 32 58 AM](https://github.com/user-attachments/assets/38a3ae9c-c6cc-49f3-b512-aa90cf99bf8d)
+![Screenshot 2025-02-18 at 10 33 05 AM](https://github.com/user-attachments/assets/11b2c033-be27-436a-9081-6740dbd0ec95)
+![Screenshot 2025-02-18 at 10 33 24 AM](https://github.com/user-attachments/assets/fbcff4db-093e-4bd4-badf-79acdcc371a9)
+![Screenshot 2025-02-18 at 10 33 30 AM](https://github.com/user-attachments/assets/6994b566-bb8d-4695-9eeb-e195ab1c4691)
+![Screenshot 2025-02-18 at 10 33 34 AM](https://github.com/user-attachments/assets/0696fe72-015a-4e4f-b5e6-0ae6cbcef3b0)
+![Screenshot 2025-02-18 at 10 33 38 AM](https://github.com/user-attachments/assets/54cab866-642a-4295-a926-bc5202567dcf)
+![Screenshot 2025-02-18 at 10 33 44 AM](https://github.com/user-attachments/assets/67abe621-d46e-41bf-88a2-b4c495ca2385)
+![Screenshot 2025-02-18 at 10 33 52 AM](https://github.com/user-attachments/assets/e569bdb8-79c1-4658-b292-19cb8b1b71c6)
+![Screenshot 2025-02-18 at 10 33 57 AM](https://github.com/user-attachments/assets/62f231bc-e4f0-487e-b3ff-cbfbc538a39b)
+![Screenshot 2025-02-18 at 10 34 03 AM](https://github.com/user-attachments/assets/ec85aaf7-537a-4280-88f9-06d34840511b)
+![Screenshot 2025-02-18 at 10 34 07 AM](https://github.com/user-attachments/assets/f5b47021-5f6d-4ba8-a92e-8cd221c3e943)
+![Screenshot 2025-02-18 at 10 34 12 AM](https://github.com/user-attachments/assets/bf3230ca-0a58-4314-b3fa-51212884c458)
+![Screenshot 2025-02-18 at 10 34 20 AM](https://github.com/user-attachments/assets/95614b01-bac0-44f0-99c9-a3f96f39680f)
+![Screenshot 2025-02-18 at 10 34 25 AM](https://github.com/user-attachments/assets/97a47efa-aed9-4a58-985e-48a5153289b5)
+![Screenshot 2025-02-18 at 10 34 29 AM](https://github.com/user-attachments/assets/07a42cc0-c545-488a-947c-80516828c5fe)
+![Screenshot 2025-02-18 at 10 34 33 AM](https://github.com/user-attachments/assets/53e81d4e-e749-4235-9fd3-b8cfbe600f71)
+![Screenshot 2025-02-18 at 10 34 37 AM](https://github.com/user-attachments/assets/ee099a1e-ce01-490f-b992-901f96e649e2)
+![Screenshot 2025-02-18 at 10 34 43 AM](https://github.com/user-attachments/assets/928f07d2-ee7a-4cb0-9c70-9e28c176bf9e)
+![Screenshot 2025-02-18 at 10 34 47 AM](https://github.com/user-attachments/assets/8f983a4c-9c97-43e1-9638-cbfe2db45a4f)
+![Screenshot 2025-02-18 at 10 34 55 AM](https://github.com/user-attachments/assets/5f8e38f6-3549-45f8-a959-aeeb0c6c065b)
+![Screenshot 2025-02-18 at 10 34 59 AM](https://github.com/user-attachments/assets/7777a86f-2236-4648-bc05-6fdf9801c2e3)
